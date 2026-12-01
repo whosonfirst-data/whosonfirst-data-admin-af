@@ -29,149 +29,30 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":6.7,
-    "name:ara_x_preferred":[
-        "\u0648\u0644\u0627\u064a\u0629 \u0628\u0627\u0646\u0634\u064a\u0631"
-    ],
-    "name:ara_x_variant":[
-        "\u0648\u0644\u0627\u064a\u0629 \u0628\u0646\u062c\u0634\u064a\u0631"
-    ],
-    "name:azb_x_preferred":[
-        "\u067e\u0646\u062c\u0634\u06cc\u0631 \u0648\u06cc\u0644\u0627\u06cc\u062a"
-    ],
     "name:aze_x_preferred":[
         "P\u0259nc\u015fir vilay\u0259ti"
-    ],
-    "name:aze_x_variant":[
-        "P\u0259nc\u015fir"
-    ],
-    "name:bel_x_preferred":[
-        "\u041f\u0440\u0430\u0432\u0456\u043d\u0446\u044b\u044f \u041f\u0430\u043d\u0434\u0436\u0448\u044d\u0440"
-    ],
-    "name:ben_x_preferred":[
-        "\u09aa\u09be\u099e\u09cd\u099c\u09b6\u09bf\u09b0 \u09aa\u09cd\u09b0\u09a6\u09c7\u09b6"
-    ],
-    "name:bul_x_preferred":[
-        "\u041f\u0430\u043d\u0434\u0436\u0448\u0438\u0440"
-    ],
-    "name:cat_x_preferred":[
-        "Prov\u00edncia de Panjshir"
-    ],
-    "name:ceb_x_preferred":[
-        "Panjshir"
-    ],
-    "name:ces_x_preferred":[
-        "Pand\u017e\u0161\u00edr"
-    ],
-    "name:ckb_x_preferred":[
-        "\u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u067e\u06d5\u0646\u062c\u0634\u06ce\u0631"
     ],
     "name:ckb_x_variant":[
         "\u067e\u0627\u0631\u06ce\u0632\u06af\u0627\u06cc \u067e\u06d5\u0646\u062c\u0634\u06cc\u0631",
         "\u067e\u06d5\u0646\u062c\u0634\u06ce\u0631"
     ],
-    "name:crh_x_preferred":[
-        "Penc\u015fir"
-    ],
-    "name:cym_x_preferred":[
-        "Panjshir"
-    ],
-    "name:dan_x_preferred":[
-        "Panjshir"
-    ],
-    "name:deu_x_preferred":[
-        "Pandschschir"
-    ],
-    "name:deu_x_variant":[
-        "Panjshir"
-    ],
-    "name:diq_x_preferred":[
-        "Penc\u015f\u00ear"
-    ],
-    "name:ell_x_preferred":[
-        "\u03a0\u03b1\u03bd\u03c4\u03b6\u03af\u03c1"
-    ],
     "name:eng_x_preferred":[
         "Parwan"
     ],
     "name:eng_x_variant":[
-        "Panjshir Province",
-        "Parvan",
-        "Panjshir"
-    ],
-    "name:epo_x_preferred":[
-        "Provinco Pan\u011d\u015dir"
-    ],
-    "name:est_x_preferred":[
-        "Panjsh\u0113ri provints"
-    ],
-    "name:eus_x_preferred":[
-        "Panjshir probintzia"
-    ],
-    "name:fas_x_preferred":[
-        "\u0648\u0644\u0627\u06cc\u062a \u067e\u0646\u062c\u0634\u06cc\u0631"
-    ],
-    "name:fin_x_preferred":[
-        "Panjshirin maakunta"
-    ],
-    "name:fra_x_preferred":[
-        "Pandjchir"
-    ],
-    "name:fra_x_variant":[
-        "Panchir"
+        "Parvan"
     ],
     "name:hbs_x_preferred":[
         "Pand\u017e\u0161irska pokrajina"
     ],
-    "name:heb_x_preferred":[
-        "\u05e4\u05e0\u05d2'\u05e9\u05d9\u05e8"
-    ],
-    "name:hin_x_preferred":[
-        "\u092a\u0902\u091c\u0936\u0940\u0930 \u092a\u094d\u0930\u093e\u0928\u094d\u0924"
-    ],
     "name:hun_x_preferred":[
         "Parwan"
-    ],
-    "name:ind_x_preferred":[
-        "Provinsi Panjshir"
-    ],
-    "name:ita_x_preferred":[
-        "Panjshir"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30d1\u30f3\u30b8\u30b7\u30fc\u30eb\u5dde"
-    ],
-    "name:kat_x_preferred":[
-        "\u10e4\u10d0\u10dc\u10ef\u10e8\u10d8\u10e0\u10d8\u10e1 \u10de\u10e0\u10dd\u10d5\u10d8\u10dc\u10ea\u10d8\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u041f\u0430\u043d\u0436\u0448\u0435\u0440"
     ],
     "name:kor_x_preferred":[
         "\ud310\uc9c0\uc2dc\ub974 \uc8fc"
     ],
-    "name:kor_x_variant":[
-        "\ud310\uc9c0\uc2dc\ub974\uc8fc"
-    ],
-    "name:lit_x_preferred":[
-        "Pand\u017e\u0161iro provincija"
-    ],
     "name:lrc_x_preferred":[
         "\u0622\u0633\u062a\u0648\u0659\u0646 \u067e\u0623\u0646\u062c\u0634\u06cc\u0631"
-    ],
-    "name:lrc_x_variant":[
-        "\u0622\u0633\u062a\u0648\u0646 \u067e\u0646\u062c\u0634\u06cc\u0631"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d2a\u0d1e\u0d4d\u0d1a\u0d4d\u0d37\u0d3f\u0d7c \u0d2a\u0d4d\u0d30\u0d35\u0d3f\u0d36\u0d4d\u0d2f"
-    ],
-    "name:mon_x_preferred":[
-        "\u041f\u0430\u043d\u0436\u0448\u0435\u0440 \u0430\u0439\u043c\u0430\u0433"
-    ],
-    "name:msa_x_preferred":[
-        "Wilayah Panjshir"
-    ],
-    "name:nan_x_preferred":[
-        "Panjshir S\u00e9ng"
     ],
     "name:new_x_preferred":[
         "\u092a\u091e\u094d\u091c\u0936\u0940\u0930 \u092a\u094d\u0930\u093e\u0928\u094d\u0924"
@@ -179,101 +60,8 @@
     "name:new_x_variant":[
         "\u092a\u0928\u091c\u0936\u0940\u0930 \u092a\u094d\u0930\u093e\u0928\u094d\u0924"
     ],
-    "name:nld_x_preferred":[
-        "Panjshir"
-    ],
-    "name:nob_x_preferred":[
-        "Panjshir"
-    ],
-    "name:oss_x_preferred":[
-        "\u041f\u0430\u043d\u0434\u0436\u0448\u0435\u0440"
-    ],
-    "name:pan_x_preferred":[
-        "\u0a2a\u0a70\u0a1c\u0a38\u0a3c\u0a3f\u0a30"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0635\u0648\u0628\u06c1 \u067e\u0646\u062c\u0634\u06cc\u0631"
-    ],
-    "name:pol_x_preferred":[
-        "Pand\u017cszir"
-    ],
-    "name:por_x_preferred":[
-        "Panjshir"
-    ],
     "name:pus_x_preferred":[
         "\u067e\u0646\u062c\u0634\u06d0\u0631 \u0648\u0644\u0627\u064a\u062a"
-    ],
-    "name:ron_x_preferred":[
-        "Provincia Panjshir"
-    ],
-    "name:rus_x_preferred":[
-        "\u041f\u0430\u043d\u0434\u0436\u0448\u0435\u0440"
-    ],
-    "name:sco_x_preferred":[
-        "Panjshir Province"
-    ],
-    "name:spa_x_preferred":[
-        "Provincia de Panjsh\u012br"
-    ],
-    "name:spa_x_variant":[
-        "Panjsh\u012br"
-    ],
-    "name:srp_x_preferred":[
-        "\u041f\u0440\u043e\u0432\u0438\u043d\u0446\u0438\u0458\u0430 \u041f\u0430\u045a\u0448\u0438\u0440"
-    ],
-    "name:sun_x_preferred":[
-        "Propinsi Panjshir"
-    ],
-    "name:swa_x_preferred":[
-        "Panjshir"
-    ],
-    "name:swe_x_preferred":[
-        "Panjshir"
-    ],
-    "name:tam_x_preferred":[
-        "\u0baa\u0bbe\u0b9e\u0bcd\u0b9a\u0bcd\u0b9a\u0bbf\u0bb0\u0bcd \u0bae\u0bbe\u0b95\u0bbe\u0ba3\u0bae\u0bcd"
-    ],
-    "name:tgk_x_preferred":[
-        "\u0412\u0438\u043b\u043e\u044f\u0442\u0438 \u041f\u0430\u043d\u04b7\u0448\u0435\u0440"
-    ],
-    "name:tgk_x_variant":[
-        "\u0432\u0438\u043b\u043e\u044f\u0442\u0438 \u041f\u0430\u043d\u04b7\u0448\u0435\u0440"
-    ],
-    "name:tgl_x_preferred":[
-        "Lalawigan ng Panjshir"
-    ],
-    "name:tur_x_preferred":[
-        "Pen\u00e7\u015fir"
-    ],
-    "name:tur_x_variant":[
-        "Pen\u00e7\u015fir Vilayeti"
-    ],
-    "name:uig_x_preferred":[
-        "\u067e\u06d5\u0646\u062c\u0634\u0649\u0631 \u06cb\u0649\u0644\u0627\u064a\u0649\u062a\u0649"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041f\u0430\u043d\u0434\u0436\u0448\u0435\u0440"
-    ],
-    "name:urd_x_preferred":[
-        "\u0635\u0648\u0628\u06c1 \u067e\u0646\u062c\u0634\u06cc\u0631"
-    ],
-    "name:urd_x_variant":[
-        "\u067e\u0646\u062c \u0634\u06cc\u0631"
-    ],
-    "name:uzb_x_preferred":[
-        "Panjsher viloyati"
-    ],
-    "name:war_x_preferred":[
-        "Panjshir"
-    ],
-    "name:wuu_x_preferred":[
-        "\u6f58\u6770\u5e0c\u5c14\u7701"
-    ],
-    "name:yue_x_preferred":[
-        "\u73ed\u54f2\u65af\u7701"
-    ],
-    "name:zho_x_preferred":[
-        "\u6f58\u5091\u5e0c\u723e\u7701"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"AFG",
@@ -369,14 +157,14 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"AF40",
-        "gn:id":6957555,
+        "gn:id":1131054,
         "gp:id":56000467,
         "hasc:id":"AF.PV",
         "iso:code":"AF-PAR",
         "iso:id":"AF-PAR",
         "loc:id":"n2012063624",
         "qs_pg:id":266216,
-        "wd:id":"Q181235",
+        "wd:id":"Q188157",
         "wk:page":"Panjshir Province"
     },
     "wof:concordances_official":"iso:code",
@@ -404,7 +192,7 @@
         "tuk",
         "bal"
     ],
-    "wof:lastmodified":1695884850,
+    "wof:lastmodified":1796118347,
     "wof:name":"Parwan",
     "wof:parent_id":85632229,
     "wof:placetype":"region",
